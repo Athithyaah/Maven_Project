@@ -1,0 +1,1 @@
+ docker swarm join --token SWMTKN-1-569rft8n9qyryjgw1zctibjlsf6cyo0oln74adzf8oho46ovn4-0cgzfrjordsg94chffyiw5upa 172.16.40.136:2377
